@@ -1,0 +1,5 @@
+Which language is used to query databases?|HTML|SQL|CSS|C|B
+Which normal form removes partial dependency?|1NF|2NF|3NF|BCNF|B
+Which property is part of ACID?|Abstract|Atomicity|Accuracy|None|B
+Which is a primary key?|Unique value|Duplicate value|Null value|Random value|A
+Which is a DBMS example?|Chrome|MySQL|Paint|Excel|B

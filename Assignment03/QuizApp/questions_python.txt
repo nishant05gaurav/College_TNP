@@ -1,0 +1,5 @@
+Which keyword defines a function in Python?|fun|def|function|define|B
+Which data type is immutable?|List|Dictionary|Tuple|Set|C
+What does len() return?|Length|Width|Height|None|A
+Which loop is in Python?|for|repeat|times|loop|A
+Which operator is for exponent?|+|*|**|//|C

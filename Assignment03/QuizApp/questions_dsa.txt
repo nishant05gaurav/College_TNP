@@ -1,0 +1,5 @@
+Which data structure uses FIFO?|Stack|Queue|Tree|Graph|B
+What is the time complexity of binary search?|O(n)|O(log n)|O(n log n)|O(1)|B
+Which sorting algorithm is fastest on average?|Bubble Sort|Selection Sort|Quick Sort|Insertion Sort|C
+Stack follows which order?|FIFO|LIFO|Random|None|B
+Linked list stores elements in?|Contiguous memory|Non-contiguous memory|File|Disk|B
